@@ -18,7 +18,9 @@ vifm: ~/docs/webs  ='F'  ---QUIT
 /home/simone  simone:29999  ---DONE (changed to simone:simone)
 /home/oem     29999:29999  ---DONE (/home/oem removed)
 
-ranger: visual amend  ---TODO
+ranger: visual amend  ---DONE
+        tag --> V --> V,  V --> V --> V --> V --> tag
+        V --> enter --> tag
 
 ranger: multiple selections boundary cycle  ---DONE
 vifm: 'O' cmd to cycle multiple selection blocks' boundaries  ---DONE
