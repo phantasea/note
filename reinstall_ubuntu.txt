@@ -206,6 +206,18 @@ change DefaultTimeoutStopSec=3s
   sudo ln -sf ../libXft.so.2.3.6 libXft.so
   sudo ln -sf ../libXft.so.2.3.6 libXft.so.2
 
+  //final solution *************************
+  sudo dpkg-divert --local --rename --add /usr/lib/x86_64-linux-gnu/libXft.so.2
+
+  For Ubuntu 20.04, dpkg-divert is the cleanest way to prevent apt updates
+  from overwriting your patched libXft.so.2 symlink,
+  because you cannot set chattr +i on a symlink or on /usr/lib/x86_64-linux-gnu
+  without breaking package management.
+  (Note: Every time apt upgrades or installs a library,
+  ldconfig runs automatically and will try to reset /usr/lib/x86_64-linux-gnu/libXft.so.2
+  back to the highest-numbered libXft.so.2.x.x file it finds in that folder.
+  Putting your patched library in /usr/local/lib avoids fighting ldconfig altogether.)
+
 ********************************************************
   pip3 install git+https://github.com/wustho/epy
   sudo apt install calibre   //to use "ebook-convert"/"ebook-viewer"

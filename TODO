@@ -1,3 +1,25 @@
+vifm: AI code refactor  --DONE
+      assert(utf8_strsw(buffer) == width);  //del by sim1: exit for chinese chars
+
+ranger: rating info refactor as a dict  --TODO
+mpi: w-->wide expand  ---TODO
+vifm: filetype uniform to imgview/vidplay/audplay/webview/ebookview  ---TODO
+
+vifm: support to show rating items with fzf  --No Need
+ranger: support to show rating items with fzf  --DONE
+ranger: rename/subst/move/delete star-rating update  --DONE
+ranger: rating info for direcotory showing issue  --DONE
+        disable to set rating info for directory
+
+vifm:   goto the last touch/rename/subst/delete file  --TODO
+ranger: goto the last touch/rename/subst/delete file  --DONE
+
+ranger: rename/subst file position issue  --DONE
+
+vifm: star-rating code refactor  --DONE
+
+vifm: g/pat/cmd supports [range]  --DONE
+
 vifm: add cmd: g/pat/cmd, v/pat/cmd  --DONE
 
 vifm: add builtin function: setcmdpos(N)  --DONE
@@ -25,16 +47,10 @@ ranger: visual amend  ---DONE
 ranger: multiple selections boundary cycle  ---DONE
 vifm: 'O' cmd to cycle multiple selection blocks' boundaries  ---DONE
 
-vifm: filetype uniform to imgview/vidplay/audplay/webview/ebookview  ---TODO
-
 ranger: visual selection boundary switch (;o/;m)  ---DONE
         toggle_visual_mode/visual_to_mid
 
-mpi: w-->wide expand  ---TODO
-
-ranger: dot cmd not using rename/search history, like vifm  ---TODO
-
-ranger/vifm: support to show rating items with fzf  ---TODO
+ranger: dot cmd not using rename/search history, like vifm  ---DONE
 
 ranger: rating info loading, check if file exists  ---QUIT
 

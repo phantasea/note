@@ -1,0 +1,3 @@
+sudo systemctl stop unattended-upgrades
+sudo apt remove unattended-upgrades
+sudo apt purge unattended-upgrades
